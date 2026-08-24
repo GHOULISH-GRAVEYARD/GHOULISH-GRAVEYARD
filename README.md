@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/4806589d-d0a9-435b-bf92-d2453d31abb3">
-  <img src="https://github.com/user-attachments/assets/4806589d-d0a9-435b-bf92-d2453d31abb3" width="1992">
+  <img src="https://github.com/user-attachments/assets/4806589d-d0a9-435b-bf92-d2453d31abb3" width="1500">
 </picture>
 
 
